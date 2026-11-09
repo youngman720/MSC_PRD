@@ -1,0 +1,514 @@
+{
+  "weekOf": "2026-11-09",
+  "generatedAt": "2026-11-09T11:12:07.751Z",
+  "blogsChecked": [
+    "Spincoaster",
+    "ROCKIN'ON JAPAN",
+    "BARKS",
+    "eggs"
+  ],
+  "blogsWithResults": [
+    "Spincoaster",
+    "BARKS",
+    "eggs"
+  ],
+  "songs": [
+    {
+      "artist": "the奥歯's",
+      "title": "花冷えて",
+      "firstSeen": "2026-11-09T11:12:07.751Z",
+      "youtubeId": null,
+      "newcomer": true,
+      "snsBuzz": false,
+      "inCircuitScene": false,
+      "tiktokUrl": "https://www.tiktok.com/search?q=the%E5%A5%A5%E6%AD%AF's%20%E8%8A%B1%E5%86%B7%E3%81%88%E3%81%A6",
+      "sources": [
+        {
+          "blog": "eggs",
+          "url": "https://eggs.mu/artist/okuba_010101/song/ba50e47d-736a-4870-a818-d53f39aaa5cc"
+        }
+      ],
+      "youtube": {
+        "videoId": "XyT-OZ1jGhw",
+        "viewCount": 162651,
+        "publishedAt": "2026-08-07T11:00:31Z",
+        "channelSubscriberCount": 515000,
+        "channelCountry": "JP",
+        "viewVelocity": 1730.1813552022486
+      }
+    },
+    {
+      "artist": "Atlas Youth",
+      "title": "星に揺られて",
+      "firstSeen": "2026-11-09T11:12:07.751Z",
+      "youtubeId": null,
+      "newcomer": true,
+      "snsBuzz": false,
+      "inCircuitScene": false,
+      "tiktokUrl": "https://www.tiktok.com/search?q=Atlas%20Youth%20%E6%98%9F%E3%81%AB%E6%8F%BA%E3%82%89%E3%82%8C%E3%81%A6",
+      "sources": [
+        {
+          "blog": "eggs",
+          "url": "https://eggs.mu/artist/atlas_youth/song/2d706f24-ab7f-4f86-a739-ea8fa2802ad3"
+        }
+      ],
+      "youtube": {
+        "videoId": "eCvyQx16DJ0",
+        "viewCount": 61365,
+        "publishedAt": "2026-04-26T10:03:28Z",
+        "channelSubscriberCount": 25,
+        "channelCountry": null,
+        "viewVelocity": 311.42208465849467
+      }
+    },
+    {
+      "artist": "siomi",
+      "title": "まってるね",
+      "firstSeen": "2026-11-09T11:12:07.751Z",
+      "youtubeId": null,
+      "newcomer": true,
+      "snsBuzz": false,
+      "inCircuitScene": false,
+      "tiktokUrl": "https://www.tiktok.com/search?q=siomi%20%E3%81%BE%E3%81%A3%E3%81%A6%E3%82%8B%E3%81%AD",
+      "sources": [
+        {
+          "blog": "eggs",
+          "url": "https://eggs.mu/artist/siomi/song/243ac9a7-50ce-421d-bb02-7694ad3fbe2d"
+        }
+      ],
+      "youtube": {
+        "videoId": "T9EQ4_fM4C0",
+        "viewCount": 27553891,
+        "publishedAt": "2022-08-11T13:20:13Z",
+        "channelSubscriberCount": 1850000,
+        "channelCountry": "JP",
+        "viewVelocity": 17766.26131693725
+      }
+    },
+    {
+      "artist": "氷菓",
+      "title": "Hash",
+      "firstSeen": "2026-11-09T11:12:07.751Z",
+      "youtubeId": null,
+      "newcomer": true,
+      "snsBuzz": false,
+      "inCircuitScene": false,
+      "tiktokUrl": "https://www.tiktok.com/search?q=%E6%B0%B7%E8%8F%93%20Hash",
+      "sources": [
+        {
+          "blog": "eggs",
+          "url": "https://eggs.mu/artist/sakura_gogo0413/song/f16e7059-59ed-4643-847e-344b8f1abacd"
+        }
+      ],
+      "youtube": {
+        "videoId": "cjwio5AYZuw",
+        "viewCount": 12747,
+        "publishedAt": "2025-08-19T11:29:32Z",
+        "channelSubscriberCount": 2460,
+        "channelCountry": "JP",
+        "viewVelocity": 28.517549595623283
+      }
+    },
+    {
+      "artist": "Settle",
+      "title": "Iris",
+      "firstSeen": "2026-11-09T11:12:07.751Z",
+      "youtubeId": null,
+      "newcomer": true,
+      "snsBuzz": false,
+      "inCircuitScene": false,
+      "tiktokUrl": "https://www.tiktok.com/search?q=Settle%20Iris",
+      "sources": [
+        {
+          "blog": "eggs",
+          "url": "https://eggs.mu/artist/Settle723/song/a3bd3ec9-57ea-4b26-8499-06ea0e616e51"
+        }
+      ],
+      "youtube": {
+        "videoId": "VZ8eIuADBtE",
+        "viewCount": 1255,
+        "publishedAt": "2026-11-07T13:46:06Z",
+        "channelSubscriberCount": 4,
+        "channelCountry": null,
+        "viewVelocity": 662.9422792129438
+      }
+    },
+    {
+      "artist": "月と徒花",
+      "title": "バンドマン（demo）",
+      "firstSeen": "2026-11-09T11:12:07.751Z",
+      "youtubeId": null,
+      "newcomer": true,
+      "snsBuzz": false,
+      "inCircuitScene": false,
+      "tiktokUrl": "https://www.tiktok.com/search?q=%E6%9C%88%E3%81%A8%E5%BE%92%E8%8A%B1%20%E3%83%90%E3%83%B3%E3%83%89%E3%83%9E%E3%83%B3%EF%BC%88demo%EF%BC%89",
+      "sources": [
+        {
+          "blog": "eggs",
+          "url": "https://eggs.mu/artist/adahana0717_1/song/c7b4b151-b281-4d96-9f87-76b66029c787"
+        }
+      ],
+      "youtube": {
+        "videoId": "i0K40f-6mLs",
+        "viewCount": 22333045,
+        "publishedAt": "2023-08-04T13:00:10Z",
+        "channelSubscriberCount": 12500000,
+        "channelCountry": "JP",
+        "viewVelocity": 18721.2486009731
+      }
+    },
+    {
+      "artist": "timelesz",
+      "title": "ザユウノメイ / 本当のことを言うと",
+      "firstSeen": "2026-11-09T11:00:00.000Z",
+      "youtubeId": null,
+      "newcomer": false,
+      "snsBuzz": false,
+      "inCircuitScene": false,
+      "tiktokUrl": "https://www.tiktok.com/search?q=timelesz%20%E3%82%B6%E3%83%A6%E3%82%A6%E3%83%8E%E3%83%A1%E3%82%A4%20%2F%20%E6%9C%AC%E5%BD%93%E3%81%AE%E3%81%93%E3%81%A8%E3%82%92%E8%A8%80%E3%81%86%E3%81%A8",
+      "sources": [
+        {
+          "blog": "BARKS",
+          "url": "https://barks.jp/news/1103441"
+        }
+      ],
+      "youtube": {
+        "videoId": "ajyEQ5xvebM",
+        "viewCount": 4689637,
+        "publishedAt": "2025-02-15T09:14:45Z",
+        "channelSubscriberCount": 8140,
+        "channelCountry": null,
+        "viewVelocity": 7419.354784408563
+      }
+    },
+    {
+      "artist": "ラウールがコラボ",
+      "title": "YUME",
+      "firstSeen": "2026-11-09T10:59:48.000Z",
+      "youtubeId": null,
+      "newcomer": false,
+      "snsBuzz": false,
+      "inCircuitScene": false,
+      "tiktokUrl": "https://www.tiktok.com/search?q=%E3%83%A9%E3%82%A6%E3%83%BC%E3%83%AB%E3%81%8C%E3%82%B3%E3%83%A9%E3%83%9C%20YUME",
+      "sources": [
+        {
+          "blog": "BARKS",
+          "url": "https://barks.jp/news/1103586"
+        }
+      ],
+      "youtube": {
+        "videoId": "6mOhPqiHX8I",
+        "viewCount": 1,
+        "publishedAt": "2026-11-09T11:10:16Z",
+        "channelSubscriberCount": 3190,
+        "channelCountry": "JP",
+        "viewVelocity": 1
+      }
+    },
+    {
+      "artist": "Stray Kids",
+      "title": "SUIATSU",
+      "firstSeen": "2026-11-09T10:22:09.000Z",
+      "youtubeId": "H9U0IWC3BzM",
+      "newcomer": false,
+      "snsBuzz": false,
+      "inCircuitScene": false,
+      "tiktokUrl": "https://www.tiktok.com/search?q=Stray%20Kids%20SUIATSU",
+      "sources": [
+        {
+          "blog": "BARKS",
+          "url": "https://barks.jp/news/1103551"
+        }
+      ],
+      "youtube": {
+        "videoId": "H9U0IWC3BzM",
+        "viewCount": 623264,
+        "publishedAt": "2026-11-08T12:00:26Z",
+        "channelSubscriberCount": 3650000,
+        "channelCountry": null,
+        "viewVelocity": 623264
+      }
+    },
+    {
+      "artist": "SATOH",
+      "title": "口笛",
+      "firstSeen": "2026-11-07T11:00:10.000Z",
+      "youtubeId": "y8Bg9LUE1U4",
+      "newcomer": false,
+      "snsBuzz": false,
+      "inCircuitScene": false,
+      "tiktokUrl": "https://www.tiktok.com/search?q=SATOH%20%E5%8F%A3%E7%AC%9B",
+      "sources": [
+        {
+          "blog": "Spincoaster",
+          "url": "https://spincoaster.com/news/satoh-kuchibue-mv"
+        }
+      ],
+      "youtube": {
+        "videoId": "y8Bg9LUE1U4",
+        "viewCount": 6467,
+        "publishedAt": "2026-11-07T11:00:13Z",
+        "channelSubscriberCount": 70,
+        "channelCountry": "JP",
+        "viewVelocity": 3220.180398380078
+      }
+    },
+    {
+      "artist": "aimi",
+      "title": "Soulmate",
+      "firstSeen": "2026-11-05T11:49:27.000Z",
+      "youtubeId": null,
+      "newcomer": false,
+      "snsBuzz": false,
+      "inCircuitScene": false,
+      "tiktokUrl": "https://www.tiktok.com/search?q=aimi%20Soulmate",
+      "sources": [
+        {
+          "blog": "Spincoaster",
+          "url": "https://spincoaster.com/news/aimi-soulmate"
+        }
+      ],
+      "youtube": {
+        "videoId": "zGkX2xP1Y1Q",
+        "viewCount": 544,
+        "publishedAt": "2026-10-27T10:04:29Z",
+        "channelSubscriberCount": 134,
+        "channelCountry": null,
+        "viewVelocity": 41.69548469533239
+      }
+    },
+    {
+      "artist": "信念を貫く者は",
+      "title": "HERO IN EURO",
+      "firstSeen": "2026-11-05T11:46:33.000Z",
+      "youtubeId": null,
+      "newcomer": false,
+      "snsBuzz": false,
+      "inCircuitScene": false,
+      "tiktokUrl": "https://www.tiktok.com/search?q=%E4%BF%A1%E5%BF%B5%E3%82%92%E8%B2%AB%E3%81%8F%E8%80%85%E3%81%AF%20HERO%20IN%20EURO",
+      "sources": [
+        {
+          "blog": "Spincoaster",
+          "url": "https://spincoaster.com/news/odetrash-hero-in-euro"
+        }
+      ],
+      "youtube": {
+        "videoId": "ufc54RdoitM",
+        "viewCount": 103513224,
+        "publishedAt": "2025-08-24T15:01:32Z",
+        "channelSubscriberCount": 4450000,
+        "channelCountry": "JP",
+        "viewVelocity": 234277.2541703703
+      }
+    },
+    {
+      "artist": "kZm",
+      "title": "Sugar Daddy Swag On",
+      "firstSeen": "2026-11-05T11:41:28.000Z",
+      "youtubeId": null,
+      "newcomer": false,
+      "snsBuzz": false,
+      "inCircuitScene": false,
+      "tiktokUrl": "https://www.tiktok.com/search?q=kZm%20Sugar%20Daddy%20Swag%20On",
+      "sources": [
+        {
+          "blog": "Spincoaster",
+          "url": "https://spincoaster.com/news/kzm-sugar-daddy-swag-on-ft-siero"
+        }
+      ],
+      "youtube": null
+    },
+    {
+      "artist": "Mellocat",
+      "title": "Hometown",
+      "firstSeen": "2026-11-03T11:29:40.000Z",
+      "youtubeId": "AjAM5opM7Ig",
+      "newcomer": false,
+      "snsBuzz": false,
+      "inCircuitScene": false,
+      "tiktokUrl": "https://www.tiktok.com/search?q=Mellocat%20Hometown",
+      "sources": [
+        {
+          "blog": "Spincoaster",
+          "url": "https://spincoaster.com/news/mellocat-hometown"
+        }
+      ],
+      "youtube": {
+        "videoId": "AjAM5opM7Ig",
+        "viewCount": 336,
+        "publishedAt": "2026-11-03T11:01:09Z",
+        "channelSubscriberCount": 509,
+        "channelCountry": "JP",
+        "viewVelocity": 55.92892893929843
+      }
+    },
+    {
+      "artist": "KEIJU",
+      "title": "Oiwai",
+      "firstSeen": "2026-11-03T11:00:53.000Z",
+      "youtubeId": "zhnDylfpWPk",
+      "newcomer": false,
+      "snsBuzz": false,
+      "inCircuitScene": false,
+      "tiktokUrl": "https://www.tiktok.com/search?q=KEIJU%20Oiwai",
+      "sources": [
+        {
+          "blog": "Spincoaster",
+          "url": "https://spincoaster.com/news/keiju-oiwai"
+        }
+      ],
+      "youtube": {
+        "videoId": "zhnDylfpWPk",
+        "viewCount": 240910,
+        "publishedAt": "2026-11-01T12:18:23Z",
+        "channelSubscriberCount": 137000,
+        "channelCountry": "JP",
+        "viewVelocity": 30287.94287416461
+      }
+    },
+    {
+      "artist": "ralph",
+      "title": "Neighborhood",
+      "firstSeen": "2026-11-03T08:02:21.000Z",
+      "youtubeId": "Xa19xMkb-PI",
+      "newcomer": false,
+      "snsBuzz": false,
+      "inCircuitScene": false,
+      "tiktokUrl": "https://www.tiktok.com/search?q=ralph%20Neighborhood",
+      "sources": [
+        {
+          "blog": "Spincoaster",
+          "url": "https://spincoaster.com/news/ralph-neighborhood-ft-campanella"
+        }
+      ],
+      "youtube": {
+        "videoId": "Xa19xMkb-PI",
+        "viewCount": 332679,
+        "publishedAt": "2026-11-01T11:00:04Z",
+        "channelSubscriberCount": 141000,
+        "channelCountry": "JP",
+        "viewVelocity": 41541.377295487575
+      }
+    },
+    {
+      "artist": "LEX",
+      "title": "真っ直ぐ生きてゆく",
+      "firstSeen": "2026-11-02T12:00:19.000Z",
+      "youtubeId": "R1h3wo-BirA",
+      "newcomer": false,
+      "snsBuzz": false,
+      "inCircuitScene": false,
+      "tiktokUrl": "https://www.tiktok.com/search?q=LEX%20%E7%9C%9F%E3%81%A3%E7%9B%B4%E3%81%90%E7%94%9F%E3%81%8D%E3%81%A6%E3%82%86%E3%81%8F",
+      "sources": [
+        {
+          "blog": "Spincoaster",
+          "url": "https://spincoaster.com/news/lex-massugu-mv"
+        }
+      ],
+      "youtube": {
+        "videoId": "R1h3wo-BirA",
+        "viewCount": 216237,
+        "publishedAt": "2026-11-02T12:00:18Z",
+        "channelSubscriberCount": 1910,
+        "channelCountry": null,
+        "viewVelocity": 31039.332340040462
+      }
+    },
+    {
+      "artist": "宇多田ヒカル",
+      "title": "Intentions",
+      "firstSeen": "2026-11-01T03:00:35.000Z",
+      "youtubeId": "TmyQDEM73nU",
+      "newcomer": false,
+      "snsBuzz": false,
+      "inCircuitScene": false,
+      "tiktokUrl": "https://www.tiktok.com/search?q=%E5%AE%87%E5%A4%9A%E7%94%B0%E3%83%92%E3%82%AB%E3%83%AB%20Intentions",
+      "sources": [
+        {
+          "blog": "Spincoaster",
+          "url": "https://spincoaster.com/news/hikaru-utada-intentions"
+        }
+      ],
+      "youtube": {
+        "videoId": "TmyQDEM73nU",
+        "viewCount": 307477,
+        "publishedAt": "2026-08-27T06:01:12Z",
+        "channelSubscriberCount": 52200,
+        "channelCountry": "JP",
+        "viewVelocity": 4143.005805072107
+      }
+    },
+    {
+      "artist": "VIDA Hollywood",
+      "title": "ほどじゃない",
+      "firstSeen": "2026-10-31T08:59:56.000Z",
+      "youtubeId": null,
+      "newcomer": false,
+      "snsBuzz": false,
+      "inCircuitScene": false,
+      "tiktokUrl": "https://www.tiktok.com/search?q=VIDA%20Hollywood%20%E3%81%BB%E3%81%A9%E3%81%98%E3%82%83%E3%81%AA%E3%81%84",
+      "sources": [
+        {
+          "blog": "Spincoaster",
+          "url": "https://spincoaster.com/news/vida-hollywood-hodojanai"
+        }
+      ],
+      "youtube": {
+        "videoId": "p_y-9gdkN1I",
+        "viewCount": 4063,
+        "publishedAt": "2026-10-27T10:02:57Z",
+        "channelSubscriberCount": 60,
+        "channelCountry": null,
+        "viewVelocity": 311.38773774587213
+      }
+    },
+    {
+      "artist": "Joe Cupertino",
+      "title": "B.E.W.A.M",
+      "firstSeen": "2026-10-30T11:00:16.000Z",
+      "youtubeId": "0Dbe_6UGz5s",
+      "newcomer": false,
+      "snsBuzz": false,
+      "inCircuitScene": false,
+      "tiktokUrl": "https://www.tiktok.com/search?q=Joe%20Cupertino%20B.E.W.A.M",
+      "sources": [
+        {
+          "blog": "Spincoaster",
+          "url": "https://spincoaster.com/news/joe-cupertino-b-e-w-a-m"
+        }
+      ],
+      "youtube": {
+        "videoId": "0Dbe_6UGz5s",
+        "viewCount": 85221,
+        "publishedAt": "2026-10-30T11:00:02Z",
+        "channelSubscriberCount": 1710,
+        "channelCountry": null,
+        "viewVelocity": 8514.947532769844
+      }
+    },
+    {
+      "artist": "MIYACHI",
+      "title": "CHOTTO CHIGAU",
+      "firstSeen": "2026-10-30T10:00:22.000Z",
+      "youtubeId": "yo00Wcayu0A",
+      "newcomer": false,
+      "snsBuzz": false,
+      "inCircuitScene": false,
+      "tiktokUrl": "https://www.tiktok.com/search?q=MIYACHI%20CHOTTO%20CHIGAU",
+      "sources": [
+        {
+          "blog": "Spincoaster",
+          "url": "https://spincoaster.com/news/miyachi-chico-carlito-chotto-chigau"
+        }
+      ],
+      "youtube": {
+        "videoId": "yo00Wcayu0A",
+        "viewCount": 140796,
+        "publishedAt": "2026-10-30T10:00:07Z",
+        "channelSubscriberCount": 213000,
+        "channelCountry": "JP",
+        "viewVelocity": 14009.540122115543
+      }
+    }
+  ]
+}
