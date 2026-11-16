@@ -1,0 +1,453 @@
+{
+  "weekOf": "2026-11-16",
+  "generatedAt": "2026-11-16T10:52:40.765Z",
+  "blogsChecked": [
+    "Spincoaster",
+    "ROCKIN'ON JAPAN",
+    "BARKS",
+    "eggs"
+  ],
+  "blogsWithResults": [
+    "Spincoaster",
+    "BARKS",
+    "eggs"
+  ],
+  "songs": [
+    {
+      "artist": "木村徹二",
+      "title": "明かりの消えた灯台",
+      "firstSeen": "2026-11-16T07:08:20.000Z",
+      "youtubeId": "QKfx5_f1PWk",
+      "newcomer": true,
+      "snsBuzz": false,
+      "inCircuitScene": false,
+      "tiktokUrl": "https://www.tiktok.com/search?q=%E6%9C%A8%E6%9D%91%E5%BE%B9%E4%BA%8C%20%E6%98%8E%E3%81%8B%E3%82%8A%E3%81%AE%E6%B6%88%E3%81%88%E3%81%9F%E7%81%AF%E5%8F%B0",
+      "sources": [
+        {
+          "blog": "BARKS",
+          "url": "https://barks.jp/news/1104843"
+        },
+        {
+          "blog": "eggs",
+          "url": "https://eggs.mu/artist/kento_maybelied/song/d72cfdc6-5ab6-4e2f-86e4-34b9354ed8f2"
+        }
+      ],
+      "youtube": {
+        "videoId": "QKfx5_f1PWk",
+        "viewCount": 120,
+        "publishedAt": "2026-11-16T10:00:07Z",
+        "channelSubscriberCount": 9840,
+        "channelCountry": "JP",
+        "viewVelocity": 120
+      }
+    },
+    {
+      "artist": "the奥歯's",
+      "title": "花冷えて",
+      "firstSeen": "2026-11-16T10:52:40.765Z",
+      "youtubeId": null,
+      "newcomer": true,
+      "snsBuzz": false,
+      "inCircuitScene": false,
+      "tiktokUrl": "https://www.tiktok.com/search?q=the%E5%A5%A5%E6%AD%AF's%20%E8%8A%B1%E5%86%B7%E3%81%88%E3%81%A6",
+      "sources": [
+        {
+          "blog": "eggs",
+          "url": "https://eggs.mu/artist/okuba_010101/song/ba50e47d-736a-4870-a818-d53f39aaa5cc"
+        }
+      ],
+      "youtube": {
+        "videoId": "XyT-OZ1jGhw",
+        "viewCount": 171305,
+        "publishedAt": "2026-08-07T11:00:31Z",
+        "channelSubscriberCount": 515000,
+        "channelCountry": "JP",
+        "viewVelocity": 1696.1805101120935
+      }
+    },
+    {
+      "artist": "Atlas Youth",
+      "title": "星に揺られて",
+      "firstSeen": "2026-11-16T10:52:40.765Z",
+      "youtubeId": null,
+      "newcomer": true,
+      "snsBuzz": false,
+      "inCircuitScene": false,
+      "tiktokUrl": "https://www.tiktok.com/search?q=Atlas%20Youth%20%E6%98%9F%E3%81%AB%E6%8F%BA%E3%82%89%E3%82%8C%E3%81%A6",
+      "sources": [
+        {
+          "blog": "eggs",
+          "url": "https://eggs.mu/artist/atlas_youth/song/2d706f24-ab7f-4f86-a739-ea8fa2802ad3"
+        }
+      ],
+      "youtube": {
+        "videoId": "eCvyQx16DJ0",
+        "viewCount": 70680,
+        "publishedAt": "2026-04-26T10:03:28Z",
+        "channelSubscriberCount": 25,
+        "channelCountry": null,
+        "viewVelocity": 346.41255475744094
+      }
+    },
+    {
+      "artist": "たなか けんと",
+      "title": "Teenager",
+      "firstSeen": "2026-11-16T10:52:40.765Z",
+      "youtubeId": null,
+      "newcomer": true,
+      "snsBuzz": false,
+      "inCircuitScene": false,
+      "tiktokUrl": "https://www.tiktok.com/search?q=%E3%81%9F%E3%81%AA%E3%81%8B%20%E3%81%91%E3%82%93%E3%81%A8%20Teenager",
+      "sources": [
+        {
+          "blog": "eggs",
+          "url": "https://eggs.mu/artist/kento_maybelied/song/92ed7e63-33e0-4375-af76-d1474d423afd"
+        }
+      ],
+      "youtube": {
+        "videoId": "-0i7Pl7q8dw",
+        "viewCount": 937084,
+        "publishedAt": "2026-08-18T03:00:35Z",
+        "channelSubscriberCount": 197000,
+        "channelCountry": null,
+        "viewVelocity": 10374.253976313865
+      }
+    },
+    {
+      "artist": "Sunny Girl",
+      "title": "地球最後の日にも",
+      "firstSeen": "2026-11-16T10:52:40.765Z",
+      "youtubeId": null,
+      "newcomer": true,
+      "snsBuzz": false,
+      "inCircuitScene": true,
+      "tiktokUrl": "https://www.tiktok.com/search?q=Sunny%20Girl%20%E5%9C%B0%E7%90%83%E6%9C%80%E5%BE%8C%E3%81%AE%E6%97%A5%E3%81%AB%E3%82%82",
+      "sources": [
+        {
+          "blog": "eggs",
+          "url": "https://eggs.mu/artist/32_sunny_girl/song/07ef21a9-4cf6-41a1-9608-1fb41be51759"
+        }
+      ],
+      "youtube": {
+        "videoId": "jONM1haB214",
+        "viewCount": 25157,
+        "publishedAt": "2025-11-15T09:00:05Z",
+        "channelSubscriberCount": 20000,
+        "channelCountry": "JP",
+        "viewVelocity": 68.72029137133057
+      }
+    },
+    {
+      "artist": "Maybe Lied",
+      "title": "星に願って",
+      "firstSeen": "2026-11-16T10:52:40.765Z",
+      "youtubeId": null,
+      "newcomer": true,
+      "snsBuzz": false,
+      "inCircuitScene": false,
+      "tiktokUrl": "https://www.tiktok.com/search?q=Maybe%20Lied%20%E6%98%9F%E3%81%AB%E9%A1%98%E3%81%A3%E3%81%A6",
+      "sources": [
+        {
+          "blog": "eggs",
+          "url": "https://eggs.mu/artist/maybeLied_band2007/song/3b322aad-104b-465d-bd7c-3137663a4914"
+        }
+      ],
+      "youtube": {
+        "videoId": "byN0H7LhTlM",
+        "viewCount": 1271,
+        "publishedAt": "2026-09-04T10:01:55Z",
+        "channelSubscriberCount": 63,
+        "channelCountry": null,
+        "viewVelocity": 17.40255516022679
+      }
+    },
+    {
+      "artist": "ZORN",
+      "title": "STAR",
+      "firstSeen": "2026-11-13T12:00:44.000Z",
+      "youtubeId": "qmcTFkYJTTI",
+      "newcomer": false,
+      "snsBuzz": false,
+      "inCircuitScene": false,
+      "tiktokUrl": "https://www.tiktok.com/search?q=ZORN%20STAR",
+      "sources": [
+        {
+          "blog": "Spincoaster",
+          "url": "https://spincoaster.com/news/zorn-star-feat-aina-the-end-aklo"
+        }
+      ],
+      "youtube": {
+        "videoId": "qmcTFkYJTTI",
+        "viewCount": 1603901,
+        "publishedAt": "2026-11-13T11:59:53Z",
+        "channelSubscriberCount": 327000,
+        "channelCountry": "JP",
+        "viewVelocity": 543082.102866716
+      }
+    },
+    {
+      "artist": "鈴木真海子",
+      "title": "recipe",
+      "firstSeen": "2026-11-13T09:13:07.000Z",
+      "youtubeId": null,
+      "newcomer": false,
+      "snsBuzz": false,
+      "inCircuitScene": false,
+      "tiktokUrl": "https://www.tiktok.com/search?q=%E9%88%B4%E6%9C%A8%E7%9C%9F%E6%B5%B7%E5%AD%90%20recipe",
+      "sources": [
+        {
+          "blog": "Spincoaster",
+          "url": "https://spincoaster.com/news/mamiko-suzuki-recipe-ft-cbs"
+        }
+      ],
+      "youtube": {
+        "videoId": "chVL_dZniAY",
+        "viewCount": 197,
+        "publishedAt": "2026-11-12T10:01:14Z",
+        "channelSubscriberCount": 7860,
+        "channelCountry": null,
+        "viewVelocity": 48.81401219802535
+      }
+    },
+    {
+      "artist": "Suchmos",
+      "title": "hi-liter",
+      "firstSeen": "2026-11-12T04:57:12.000Z",
+      "youtubeId": "nxD3D3c3fsU",
+      "newcomer": false,
+      "snsBuzz": false,
+      "inCircuitScene": false,
+      "tiktokUrl": "https://www.tiktok.com/search?q=Suchmos%20hi-liter",
+      "sources": [
+        {
+          "blog": "Spincoaster",
+          "url": "https://spincoaster.com/news/suchmos-hi-liter-for-samurai-blue-movie"
+        }
+      ],
+      "youtube": {
+        "videoId": "nxD3D3c3fsU",
+        "viewCount": 23639,
+        "publishedAt": "2026-11-12T03:00:01Z",
+        "channelSubscriberCount": 1310,
+        "channelCountry": "JP",
+        "viewVelocity": 5461.575792786158
+      }
+    },
+    {
+      "artist": "Doona",
+      "title": "Timeless Freedom Core",
+      "firstSeen": "2026-11-11T11:00:34.000Z",
+      "youtubeId": "OcVO42OjhmE",
+      "newcomer": false,
+      "snsBuzz": false,
+      "inCircuitScene": true,
+      "tiktokUrl": "https://www.tiktok.com/search?q=Doona%20Timeless%20Freedom%20Core",
+      "sources": [
+        {
+          "blog": "Spincoaster",
+          "url": "https://spincoaster.com/news/doona-timeless-freedom-core"
+        }
+      ],
+      "youtube": {
+        "videoId": "OcVO42OjhmE",
+        "viewCount": 1883,
+        "publishedAt": "2026-11-11T11:00:06Z",
+        "channelSubscriberCount": 10200,
+        "channelCountry": null,
+        "viewVelocity": 376.98853817545034
+      }
+    },
+    {
+      "artist": "DURDN",
+      "title": "rewind",
+      "firstSeen": "2026-11-11T09:49:16.000Z",
+      "youtubeId": "NEZQwFCDSrQ",
+      "newcomer": false,
+      "snsBuzz": false,
+      "inCircuitScene": false,
+      "tiktokUrl": "https://www.tiktok.com/search?q=DURDN%20rewind",
+      "sources": [
+        {
+          "blog": "Spincoaster",
+          "url": "https://spincoaster.com/news/durdn-rewind"
+        }
+      ],
+      "youtube": {
+        "videoId": "NEZQwFCDSrQ",
+        "viewCount": 4874,
+        "publishedAt": "2026-11-11T12:00:10Z",
+        "channelSubscriberCount": 32500,
+        "channelCountry": null,
+        "viewVelocity": 984.0234775605554
+      }
+    },
+    {
+      "artist": "Sagiri Sól",
+      "title": "wagamama",
+      "firstSeen": "2026-11-11T09:00:18.000Z",
+      "youtubeId": null,
+      "newcomer": false,
+      "snsBuzz": false,
+      "inCircuitScene": false,
+      "tiktokUrl": "https://www.tiktok.com/search?q=Sagiri%20S%C3%B3l%20wagamama",
+      "sources": [
+        {
+          "blog": "Spincoaster",
+          "url": "https://spincoaster.com/news/sagiri-sol-wagamama"
+        }
+      ],
+      "youtube": {
+        "videoId": "OBPH0eA4hVU",
+        "viewCount": 571,
+        "publishedAt": "2026-11-10T15:05:30Z",
+        "channelSubscriberCount": 73,
+        "channelCountry": null,
+        "viewVelocity": 98.03534169855455
+      }
+    },
+    {
+      "artist": "SICK ON PRAY",
+      "title": "STAY",
+      "firstSeen": "2026-11-11T09:00:13.000Z",
+      "youtubeId": "69gspkHFnpo",
+      "newcomer": false,
+      "snsBuzz": false,
+      "inCircuitScene": false,
+      "tiktokUrl": "https://www.tiktok.com/search?q=SICK%20ON%20PRAY%20STAY",
+      "sources": [
+        {
+          "blog": "Spincoaster",
+          "url": "https://spincoaster.com/news/sick-on-pray-stay-ft-jelly"
+        }
+      ],
+      "youtube": {
+        "videoId": "69gspkHFnpo",
+        "viewCount": 661,
+        "publishedAt": "2026-11-11T11:00:09Z",
+        "channelSubscriberCount": 632,
+        "channelCountry": null,
+        "viewVelocity": 132.337310681605
+      }
+    },
+    {
+      "artist": "柴田聡子",
+      "title": "Tシャツの字",
+      "firstSeen": "2026-11-11T03:00:43.000Z",
+      "youtubeId": null,
+      "newcomer": false,
+      "snsBuzz": false,
+      "inCircuitScene": true,
+      "tiktokUrl": "https://www.tiktok.com/search?q=%E6%9F%B4%E7%94%B0%E8%81%A1%E5%AD%90%20T%E3%82%B7%E3%83%A3%E3%83%84%E3%81%AE%E5%AD%97",
+      "sources": [
+        {
+          "blog": "Spincoaster",
+          "url": "https://spincoaster.com/news/satoko-shibata-nice-tee"
+        }
+      ],
+      "youtube": {
+        "videoId": "RlyRhdE4fkM",
+        "viewCount": 7755,
+        "publishedAt": "2026-11-10T10:03:48Z",
+        "channelSubscriberCount": 315,
+        "channelCountry": null,
+        "viewVelocity": 1285.2290225802326
+      }
+    },
+    {
+      "artist": "(sic)boy",
+      "title": "GET FREE",
+      "firstSeen": "2026-11-10T15:00:31.000Z",
+      "youtubeId": null,
+      "newcomer": false,
+      "snsBuzz": false,
+      "inCircuitScene": false,
+      "tiktokUrl": "https://www.tiktok.com/search?q=(sic)boy%20GET%20FREE",
+      "sources": [
+        {
+          "blog": "Spincoaster",
+          "url": "https://spincoaster.com/news/sicboy-km-get-free"
+        }
+      ],
+      "youtube": {
+        "videoId": "CHc8yPbKYDs",
+        "viewCount": 1033,
+        "publishedAt": "2026-11-10T10:01:21Z",
+        "channelSubscriberCount": 0,
+        "channelCountry": null,
+        "viewVelocity": 171.149881529919
+      }
+    },
+    {
+      "artist": "isa",
+      "title": "heartache",
+      "firstSeen": "2026-11-10T15:00:06.000Z",
+      "youtubeId": "dkWTYQbAcco",
+      "newcomer": false,
+      "snsBuzz": false,
+      "inCircuitScene": false,
+      "tiktokUrl": "https://www.tiktok.com/search?q=isa%20heartache",
+      "sources": [
+        {
+          "blog": "Spincoaster",
+          "url": "https://spincoaster.com/news/isa-heartache"
+        }
+      ],
+      "youtube": {
+        "videoId": "dkWTYQbAcco",
+        "viewCount": 13229,
+        "publishedAt": "2026-03-20T12:00:06Z",
+        "channelSubscriberCount": 574,
+        "channelCountry": null,
+        "viewVelocity": 54.90278232368282
+      }
+    },
+    {
+      "artist": "TAXMEN",
+      "title": "PLACEBO",
+      "firstSeen": "2026-11-10T11:00:59.000Z",
+      "youtubeId": null,
+      "newcomer": false,
+      "snsBuzz": false,
+      "inCircuitScene": false,
+      "tiktokUrl": "https://www.tiktok.com/search?q=TAXMEN%20PLACEBO",
+      "sources": [
+        {
+          "blog": "Spincoaster",
+          "url": "https://spincoaster.com/news/punpee-omsb-taxmen-placebo"
+        }
+      ],
+      "youtube": {
+        "videoId": "bVB6wfV2JTw",
+        "viewCount": 11784,
+        "publishedAt": "2026-11-11T09:00:25Z",
+        "channelSubscriberCount": 1310,
+        "channelCountry": "JP",
+        "viewVelocity": 2320.616829585343
+      }
+    },
+    {
+      "artist": "SATOH",
+      "title": "口笛",
+      "firstSeen": "2026-11-07T11:00:10.000Z",
+      "youtubeId": "y8Bg9LUE1U4",
+      "newcomer": false,
+      "snsBuzz": false,
+      "inCircuitScene": false,
+      "tiktokUrl": "https://www.tiktok.com/search?q=SATOH%20%E5%8F%A3%E7%AC%9B",
+      "sources": [
+        {
+          "blog": "Spincoaster",
+          "url": "https://spincoaster.com/news/satoh-kuchibue-mv"
+        }
+      ],
+      "youtube": {
+        "videoId": "y8Bg9LUE1U4",
+        "viewCount": 12990,
+        "publishedAt": "2026-11-07T11:00:13Z",
+        "channelSubscriberCount": 70,
+        "channelCountry": "JP",
+        "viewVelocity": 1444.1732326155504
+      }
+    }
+  ]
+}
