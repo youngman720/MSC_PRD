@@ -1,0 +1,352 @@
+{
+  "weekOf": "2026-11-23",
+  "generatedAt": "2026-11-23T12:04:48.141Z",
+  "blogsChecked": [
+    "Spincoaster",
+    "ROCKIN'ON JAPAN",
+    "BARKS",
+    "eggs"
+  ],
+  "blogsWithResults": [
+    "Spincoaster",
+    "BARKS"
+  ],
+  "songs": [
+    {
+      "artist": "LIL LEAGUE",
+      "title": "BAD BOYS",
+      "firstSeen": "2026-11-23T10:31:54.000Z",
+      "youtubeId": "6mXhImjN_sc",
+      "newcomer": false,
+      "snsBuzz": false,
+      "inCircuitScene": false,
+      "tiktokUrl": "https://www.tiktok.com/search?q=LIL%20LEAGUE%20BAD%20BOYS",
+      "sources": [
+        {
+          "blog": "BARKS",
+          "url": "https://barks.jp/news/1106364"
+        }
+      ],
+      "youtube": {
+        "videoId": "6mXhImjN_sc",
+        "viewCount": 32551,
+        "publishedAt": "2026-11-17T15:00:10Z",
+        "channelSubscriberCount": 14700,
+        "channelCountry": "JP",
+        "viewVelocity": 5537.561420663703
+      }
+    },
+    {
+      "artist": "YOGEE NEW WAVES",
+      "title": "Night Picnic",
+      "firstSeen": "2026-11-20T11:00:35.000Z",
+      "youtubeId": "H9xLsAgf_xg",
+      "newcomer": false,
+      "snsBuzz": false,
+      "inCircuitScene": false,
+      "tiktokUrl": "https://www.tiktok.com/search?q=YOGEE%20NEW%20WAVES%20Night%20Picnic",
+      "sources": [
+        {
+          "blog": "Spincoaster",
+          "url": "https://spincoaster.com/news/yogee-new-waves-night-picnic-mv"
+        }
+      ],
+      "youtube": {
+        "videoId": "H9xLsAgf_xg",
+        "viewCount": 57605,
+        "publishedAt": "2026-11-19T12:00:06Z",
+        "channelSubscriberCount": 57500,
+        "channelCountry": "JP",
+        "viewVelocity": 14389.50269479221
+      }
+    },
+    {
+      "artist": "Suchmos",
+      "title": "hi-liter",
+      "firstSeen": "2026-11-20T03:00:31.000Z",
+      "youtubeId": "nxD3D3c3fsU",
+      "newcomer": false,
+      "snsBuzz": false,
+      "inCircuitScene": false,
+      "tiktokUrl": "https://www.tiktok.com/search?q=Suchmos%20hi-liter",
+      "sources": [
+        {
+          "blog": "Spincoaster",
+          "url": "https://spincoaster.com/news/suchmos-autobahn-hi-liter"
+        }
+      ],
+      "youtube": {
+        "videoId": "nxD3D3c3fsU",
+        "viewCount": 28999,
+        "publishedAt": "2026-11-12T03:00:01Z",
+        "channelSubscriberCount": 1590,
+        "channelCountry": "JP",
+        "viewVelocity": 2548.618017169243
+      }
+    },
+    {
+      "artist": "GamBall",
+      "title": "さくらんど",
+      "firstSeen": "2026-11-19T13:02:18.000Z",
+      "youtubeId": "ijDNj76KTXM",
+      "newcomer": false,
+      "snsBuzz": false,
+      "inCircuitScene": false,
+      "tiktokUrl": "https://www.tiktok.com/search?q=GamBall%20%E3%81%95%E3%81%8F%E3%82%89%E3%82%93%E3%81%A9",
+      "sources": [
+        {
+          "blog": "Spincoaster",
+          "url": "https://spincoaster.com/news/gamball-sakuland"
+        }
+      ],
+      "youtube": {
+        "videoId": "ijDNj76KTXM",
+        "viewCount": 17149,
+        "publishedAt": "2026-11-18T12:00:08Z",
+        "channelSubscriberCount": 221,
+        "channelCountry": null,
+        "viewVelocity": 3427.577303395022
+      }
+    },
+    {
+      "artist": "AOTO",
+      "title": "Passport Flow",
+      "firstSeen": "2026-11-19T12:47:05.000Z",
+      "youtubeId": "Qta3QTrz_Es",
+      "newcomer": false,
+      "snsBuzz": false,
+      "inCircuitScene": false,
+      "tiktokUrl": "https://www.tiktok.com/search?q=AOTO%20Passport%20Flow",
+      "sources": [
+        {
+          "blog": "Spincoaster",
+          "url": "https://spincoaster.com/news/aoto-passport-flow-mv"
+        }
+      ],
+      "youtube": {
+        "videoId": "Qta3QTrz_Es",
+        "viewCount": 95825,
+        "publishedAt": "2026-11-19T10:00:09Z",
+        "channelSubscriberCount": 13700,
+        "channelCountry": null,
+        "viewVelocity": 23448.793878197408
+      }
+    },
+    {
+      "artist": "mei ehara",
+      "title": "WALKING!",
+      "firstSeen": "2026-11-19T11:00:36.000Z",
+      "youtubeId": null,
+      "newcomer": false,
+      "snsBuzz": false,
+      "inCircuitScene": false,
+      "tiktokUrl": "https://www.tiktok.com/search?q=mei%20ehara%20WALKING!",
+      "sources": [
+        {
+          "blog": "Spincoaster",
+          "url": "https://spincoaster.com/news/mei-ehara-walking"
+        }
+      ],
+      "youtube": {
+        "videoId": "Phxz03HhDwE",
+        "viewCount": 5582,
+        "publishedAt": "2026-11-19T10:03:03Z",
+        "channelSubscriberCount": 534,
+        "channelCountry": null,
+        "viewVelocity": 1366.613131884072
+      }
+    },
+    {
+      "artist": "RhymeTube",
+      "title": "LAST SONG",
+      "firstSeen": "2026-11-18T11:00:09.000Z",
+      "youtubeId": "o8qZd-iFoQg",
+      "newcomer": false,
+      "snsBuzz": false,
+      "inCircuitScene": false,
+      "tiktokUrl": "https://www.tiktok.com/search?q=RhymeTube%20LAST%20SONG",
+      "sources": [
+        {
+          "blog": "Spincoaster",
+          "url": "https://spincoaster.com/news/rhymetube-last-song-ft-seeda"
+        }
+      ],
+      "youtube": {
+        "videoId": "o8qZd-iFoQg",
+        "viewCount": 102050,
+        "publishedAt": "2026-11-18T11:00:22Z",
+        "channelSubscriberCount": 3700,
+        "channelCountry": "JP",
+        "viewVelocity": 20228.962909968268
+      }
+    },
+    {
+      "artist": "VivaOla",
+      "title": "wha!",
+      "firstSeen": "2026-11-18T09:00:12.000Z",
+      "youtubeId": null,
+      "newcomer": false,
+      "snsBuzz": false,
+      "inCircuitScene": false,
+      "tiktokUrl": "https://www.tiktok.com/search?q=VivaOla%20wha!",
+      "sources": [
+        {
+          "blog": "Spincoaster",
+          "url": "https://spincoaster.com/news/vivaola-wha-joe-nishizawa-ibuki"
+        }
+      ],
+      "youtube": {
+        "videoId": "fF2h4knOHF0",
+        "viewCount": 946,
+        "publishedAt": "2026-11-17T10:05:05Z",
+        "channelSubscriberCount": 400,
+        "channelCountry": null,
+        "viewVelocity": 155.51183746968778
+      }
+    },
+    {
+      "artist": "1st",
+      "title": "諦めてる",
+      "firstSeen": "2026-11-18T08:30:07.000Z",
+      "youtubeId": null,
+      "newcomer": true,
+      "snsBuzz": false,
+      "inCircuitScene": false,
+      "tiktokUrl": "https://www.tiktok.com/search?q=1st%20%E8%AB%A6%E3%82%81%E3%81%A6%E3%82%8B",
+      "sources": [
+        {
+          "blog": "Spincoaster",
+          "url": "https://spincoaster.com/news/5ho-sakai-akirameteru"
+        }
+      ],
+      "youtube": {
+        "videoId": "U5LQsznPa5s",
+        "viewCount": 103542,
+        "publishedAt": "2025-03-26T11:00:06Z",
+        "channelSubscriberCount": 752000,
+        "channelCountry": "JP",
+        "viewVelocity": 170.56727518815467
+      }
+    },
+    {
+      "artist": "宇多田ヒカルの",
+      "title": "Intentions",
+      "firstSeen": "2026-11-18T08:02:46.000Z",
+      "youtubeId": "TmyQDEM73nU",
+      "newcomer": false,
+      "snsBuzz": false,
+      "inCircuitScene": false,
+      "tiktokUrl": "https://www.tiktok.com/search?q=%E5%AE%87%E5%A4%9A%E7%94%B0%E3%83%92%E3%82%AB%E3%83%AB%E3%81%AE%20Intentions",
+      "sources": [
+        {
+          "blog": "Spincoaster",
+          "url": "https://spincoaster.com/news/utada-hikaru-intentions-mutek-qobuz"
+        }
+      ],
+      "youtube": {
+        "videoId": "TmyQDEM73nU",
+        "viewCount": 322236,
+        "publishedAt": "2026-08-27T06:01:12Z",
+        "channelSubscriberCount": 52200,
+        "channelCountry": "JP",
+        "viewVelocity": 3651.295929761626
+      }
+    },
+    {
+      "artist": "the Po",
+      "title": "Something New",
+      "firstSeen": "2026-11-18T04:11:23.000Z",
+      "youtubeId": "ul84e7mmYck",
+      "newcomer": false,
+      "snsBuzz": false,
+      "inCircuitScene": true,
+      "tiktokUrl": "https://www.tiktok.com/search?q=the%20Po%20Something%20New",
+      "sources": [
+        {
+          "blog": "Spincoaster",
+          "url": "https://spincoaster.com/news/the-po-something-new-gaku-kano"
+        }
+      ],
+      "youtube": {
+        "videoId": "ul84e7mmYck",
+        "viewCount": 15057,
+        "publishedAt": "2026-11-17T15:00:27Z",
+        "channelSubscriberCount": 8370,
+        "channelCountry": "JP",
+        "viewVelocity": 2561.5757831725896
+      }
+    },
+    {
+      "artist": "柴田聡子の",
+      "title": "溺愛",
+      "firstSeen": "2026-11-18T03:38:55.000Z",
+      "youtubeId": "pNe2xybVZVQ",
+      "newcomer": false,
+      "snsBuzz": false,
+      "inCircuitScene": false,
+      "tiktokUrl": "https://www.tiktok.com/search?q=%E6%9F%B4%E7%94%B0%E8%81%A1%E5%AD%90%E3%81%AE%20%E6%BA%BA%E6%84%9B",
+      "sources": [
+        {
+          "blog": "Spincoaster",
+          "url": "https://spincoaster.com/news/satoko-shibata-dekiai-anime-op"
+        }
+      ],
+      "youtube": {
+        "videoId": "pNe2xybVZVQ",
+        "viewCount": 85841,
+        "publishedAt": "2026-11-19T09:00:06Z",
+        "channelSubscriberCount": 21600,
+        "channelCountry": "JP",
+        "viewVelocity": 20793.4784152818
+      }
+    },
+    {
+      "artist": "Shöka",
+      "title": "quiet rondo",
+      "firstSeen": "2026-11-17T15:00:21.000Z",
+      "youtubeId": null,
+      "newcomer": false,
+      "snsBuzz": false,
+      "inCircuitScene": false,
+      "tiktokUrl": "https://www.tiktok.com/search?q=Sh%C3%B6ka%20quiet%20rondo",
+      "sources": [
+        {
+          "blog": "Spincoaster",
+          "url": "https://spincoaster.com/news/shoka-quiet-rondo"
+        }
+      ],
+      "youtube": {
+        "videoId": "nc7c1NNdxf8",
+        "viewCount": 108,
+        "publishedAt": "2026-08-24T08:20:10Z",
+        "channelSubscriberCount": 156,
+        "channelCountry": "JP",
+        "viewVelocity": 1.1847821706920438
+      }
+    },
+    {
+      "artist": "OZworld",
+      "title": "龍が舞う",
+      "firstSeen": "2026-11-16T15:00:55.000Z",
+      "youtubeId": null,
+      "newcomer": false,
+      "snsBuzz": false,
+      "inCircuitScene": false,
+      "tiktokUrl": "https://www.tiktok.com/search?q=OZworld%20%E9%BE%8D%E3%81%8C%E8%88%9E%E3%81%86",
+      "sources": [
+        {
+          "blog": "Spincoaster",
+          "url": "https://spincoaster.com/news/ozworld-ryugamau"
+        }
+      ],
+      "youtube": {
+        "videoId": "2RzWByeAkNM",
+        "viewCount": 47807,
+        "publishedAt": "2026-11-16T15:05:01Z",
+        "channelSubscriberCount": 4240,
+        "channelCountry": null,
+        "viewVelocity": 6953.895993516128
+      }
+    }
+  ]
+}
