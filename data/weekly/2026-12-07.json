@@ -1,0 +1,159 @@
+{
+  "weekOf": "2026-12-07",
+  "generatedAt": "2026-12-07T12:58:05.930Z",
+  "blogsChecked": [
+    "Spincoaster",
+    "ROCKIN'ON JAPAN",
+    "BARKS",
+    "eggs"
+  ],
+  "blogsWithResults": [
+    "Spincoaster"
+  ],
+  "songs": [
+    {
+      "artist": "vinc3nt",
+      "title": "Calling U",
+      "firstSeen": "2026-12-04T11:00:19.000Z",
+      "youtubeId": "-jv0lXCZe3A",
+      "newcomer": false,
+      "snsBuzz": false,
+      "inCircuitScene": false,
+      "tiktokUrl": "https://www.tiktok.com/search?q=vinc3nt%20Calling%20U",
+      "sources": [
+        {
+          "blog": "Spincoaster",
+          "url": "https://spincoaster.com/news/vinc3nt-calling-u-mv-bachlogic"
+        }
+      ],
+      "youtube": {
+        "videoId": "-jv0lXCZe3A",
+        "viewCount": 33776,
+        "publishedAt": "2026-12-04T10:59:48Z",
+        "channelSubscriberCount": 532,
+        "channelCountry": "JP",
+        "viewVelocity": 10958.577109480348
+      }
+    },
+    {
+      "artist": "orlik",
+      "title": "lidded planet",
+      "firstSeen": "2026-12-02T10:00:22.000Z",
+      "youtubeId": "YDOU-m1_CpU",
+      "newcomer": false,
+      "snsBuzz": false,
+      "inCircuitScene": false,
+      "tiktokUrl": "https://www.tiktok.com/search?q=orlik%20lidded%20planet",
+      "sources": [
+        {
+          "blog": "Spincoaster",
+          "url": "https://spincoaster.com/news/orlik-lidded"
+        }
+      ],
+      "youtube": {
+        "videoId": "YDOU-m1_CpU",
+        "viewCount": 242,
+        "publishedAt": "2026-12-02T10:00:26Z",
+        "channelSubscriberCount": 133,
+        "channelCountry": null,
+        "viewVelocity": 47.234453771318314
+      }
+    },
+    {
+      "artist": "keigo",
+      "title": "Super Bloom",
+      "firstSeen": "2026-12-02T05:17:26.000Z",
+      "youtubeId": null,
+      "newcomer": false,
+      "snsBuzz": false,
+      "inCircuitScene": false,
+      "tiktokUrl": "https://www.tiktok.com/search?q=keigo%20Super%20Bloom",
+      "sources": [
+        {
+          "blog": "Spincoaster",
+          "url": "https://spincoaster.com/news/keigo-super-bloom-mukuro-zin"
+        }
+      ],
+      "youtube": {
+        "videoId": "i5H5Ar0QKMw",
+        "viewCount": 339,
+        "publishedAt": "2026-11-24T10:01:10Z",
+        "channelSubscriberCount": 136,
+        "channelCountry": null,
+        "viewVelocity": 25.83276458287193
+      }
+    },
+    {
+      "artist": "三田珠理 × Tomggg",
+      "title": "ゆめくらい",
+      "firstSeen": "2026-12-01T11:00:25.000Z",
+      "youtubeId": "SR0QJI2HMC8",
+      "newcomer": false,
+      "snsBuzz": false,
+      "inCircuitScene": false,
+      "tiktokUrl": "https://www.tiktok.com/search?q=%E4%B8%89%E7%94%B0%E7%8F%A0%E7%90%86%20%C3%97%20Tomggg%20%E3%82%86%E3%82%81%E3%81%8F%E3%82%89%E3%81%84",
+      "sources": [
+        {
+          "blog": "Spincoaster",
+          "url": "https://spincoaster.com/news/juri-mita-tomggg-yumekurai"
+        }
+      ],
+      "youtube": {
+        "videoId": "SR0QJI2HMC8",
+        "viewCount": 54,
+        "publishedAt": "2026-07-07T10:03:48Z",
+        "channelSubscriberCount": 5,
+        "channelCountry": null,
+        "viewVelocity": 0.35266217952772116
+      }
+    },
+    {
+      "artist": "荒田洸",
+      "title": "Fade into Silence",
+      "firstSeen": "2026-12-01T09:00:38.000Z",
+      "youtubeId": "y47COBXwFhA",
+      "newcomer": false,
+      "snsBuzz": false,
+      "inCircuitScene": false,
+      "tiktokUrl": "https://www.tiktok.com/search?q=%E8%8D%92%E7%94%B0%E6%B4%B8%20Fade%20into%20Silence",
+      "sources": [
+        {
+          "blog": "Spincoaster",
+          "url": "https://spincoaster.com/news/hikaru-arata-fade-into-silence-live"
+        }
+      ],
+      "youtube": {
+        "videoId": "y47COBXwFhA",
+        "viewCount": 1354,
+        "publishedAt": "2026-12-01T09:00:10Z",
+        "channelSubscriberCount": 2530,
+        "channelCountry": "JP",
+        "viewVelocity": 219.61870888365465
+      }
+    },
+    {
+      "artist": "tofubeats",
+      "title": "Superlight",
+      "firstSeen": "2026-11-30T12:00:46.000Z",
+      "youtubeId": null,
+      "newcomer": false,
+      "snsBuzz": false,
+      "inCircuitScene": false,
+      "tiktokUrl": "https://www.tiktok.com/search?q=tofubeats%20Superlight",
+      "sources": [
+        {
+          "blog": "Spincoaster",
+          "url": "https://spincoaster.com/news/tofubeats-superlight-skryu-tokkuli"
+        }
+      ],
+      "youtube": {
+        "videoId": "3JMm6UkBKWo",
+        "viewCount": 45497,
+        "publishedAt": "2026-12-04T13:00:11Z",
+        "channelSubscriberCount": 164000,
+        "channelCountry": "JP",
+        "viewVelocity": 15172.987984595808
+      }
+    }
+  ]
+}
