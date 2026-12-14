@@ -1,0 +1,328 @@
+{
+  "weekOf": "2026-12-14",
+  "generatedAt": "2026-12-14T18:52:22.948Z",
+  "blogsChecked": [
+    "Spincoaster",
+    "ROCKIN'ON JAPAN",
+    "BARKS",
+    "eggs"
+  ],
+  "blogsWithResults": [
+    "Spincoaster",
+    "BARKS"
+  ],
+  "songs": [
+    {
+      "artist": "Ryosuke Yamada & JEONGHAN",
+      "title": "Afterglow",
+      "firstSeen": "2026-12-14T12:00:09.000Z",
+      "youtubeId": "DDuNMxDZ0l4",
+      "newcomer": false,
+      "snsBuzz": false,
+      "inCircuitScene": false,
+      "tiktokUrl": "https://www.tiktok.com/search?q=Ryosuke%20Yamada%20%26%20JEONGHAN%20Afterglow",
+      "sources": [
+        {
+          "blog": "BARKS",
+          "url": "https://barks.jp/news/1110180"
+        }
+      ],
+      "youtube": {
+        "videoId": "DDuNMxDZ0l4",
+        "viewCount": 126430,
+        "publishedAt": "2026-12-14T12:00:08Z",
+        "channelSubscriberCount": 903000,
+        "channelCountry": "JP",
+        "viewVelocity": 126430
+      }
+    },
+    {
+      "artist": "TVアニメ『カリスマ』",
+      "title": "えぶりでいジャンボリー",
+      "firstSeen": "2026-12-14T11:00:39.000Z",
+      "youtubeId": "18_xUc3vi2g",
+      "newcomer": false,
+      "snsBuzz": false,
+      "inCircuitScene": false,
+      "tiktokUrl": "https://www.tiktok.com/search?q=TV%E3%82%A2%E3%83%8B%E3%83%A1%E3%80%8E%E3%82%AB%E3%83%AA%E3%82%B9%E3%83%9E%E3%80%8F%20%E3%81%88%E3%81%B6%E3%82%8A%E3%81%A7%E3%81%84%E3%82%B8%E3%83%A3%E3%83%B3%E3%83%9C%E3%83%AA%E3%83%BC",
+      "sources": [
+        {
+          "blog": "BARKS",
+          "url": "https://barks.jp/news/1110242"
+        }
+      ],
+      "youtube": {
+        "videoId": "18_xUc3vi2g",
+        "viewCount": 9,
+        "publishedAt": "2026-12-14T02:14:40Z",
+        "channelSubscriberCount": 237000,
+        "channelCountry": null,
+        "viewVelocity": 9
+      }
+    },
+    {
+      "artist": "Shunské G & The Peas",
+      "title": "I’ll Be Back",
+      "firstSeen": "2026-12-14T11:00:30.000Z",
+      "youtubeId": "okMpvNgoAYI",
+      "newcomer": true,
+      "snsBuzz": false,
+      "inCircuitScene": false,
+      "tiktokUrl": "https://www.tiktok.com/search?q=Shunsk%C3%A9%20G%20%26%20The%20Peas%20I%E2%80%99ll%20Be%20Back",
+      "sources": [
+        {
+          "blog": "Spincoaster",
+          "url": "https://spincoaster.com/news/shunske-g-the-peas-ill-be-back"
+        }
+      ],
+      "youtube": {
+        "videoId": "okMpvNgoAYI",
+        "viewCount": 7035,
+        "publishedAt": "2026-12-01T10:02:03Z",
+        "channelSubscriberCount": 2320,
+        "channelCountry": null,
+        "viewVelocity": 526.2454566715414
+      }
+    },
+    {
+      "artist": "Lienel",
+      "title": "ラブ！ディスコティック",
+      "firstSeen": "2026-12-14T10:00:28.000Z",
+      "youtubeId": "cuagGaVAVQg",
+      "newcomer": false,
+      "snsBuzz": false,
+      "inCircuitScene": false,
+      "tiktokUrl": "https://www.tiktok.com/search?q=Lienel%20%E3%83%A9%E3%83%96%EF%BC%81%E3%83%87%E3%82%A3%E3%82%B9%E3%82%B3%E3%83%86%E3%82%A3%E3%83%83%E3%82%AF",
+      "sources": [
+        {
+          "blog": "BARKS",
+          "url": "https://barks.jp/news/1110223"
+        }
+      ],
+      "youtube": {
+        "videoId": "cuagGaVAVQg",
+        "viewCount": 54733,
+        "publishedAt": "2026-12-14T10:00:21Z",
+        "channelSubscriberCount": 161000,
+        "channelCountry": "JP",
+        "viewVelocity": 54733
+      }
+    },
+    {
+      "artist": "Awich × Kohjiya × T-Pablow",
+      "title": "Bigger Than Big",
+      "firstSeen": "2026-12-14T10:00:05.000Z",
+      "youtubeId": null,
+      "newcomer": false,
+      "snsBuzz": false,
+      "inCircuitScene": false,
+      "tiktokUrl": "https://www.tiktok.com/search?q=Awich%20%C3%97%20Kohjiya%20%C3%97%20T-Pablow%20Bigger%20Than%20Big",
+      "sources": [
+        {
+          "blog": "Spincoaster",
+          "url": "https://spincoaster.com/news/awich-kohjiya-t-pablow-bigger-than-big"
+        }
+      ],
+      "youtube": {
+        "videoId": "NuF2hG0W6u4",
+        "viewCount": 2282,
+        "publishedAt": "2026-10-26T23:16:34Z",
+        "channelSubscriberCount": 129,
+        "channelCountry": null,
+        "viewVelocity": 46.74645229737842
+      }
+    },
+    {
+      "artist": "IO",
+      "title": "BACK IN BLUE (DEMO)",
+      "firstSeen": "2026-12-11T11:00:55.000Z",
+      "youtubeId": null,
+      "newcomer": false,
+      "snsBuzz": false,
+      "inCircuitScene": false,
+      "tiktokUrl": "https://www.tiktok.com/search?q=IO%20BACK%20IN%20BLUE%20(DEMO)",
+      "sources": [
+        {
+          "blog": "Spincoaster",
+          "url": "https://spincoaster.com/news/io-back-in-blue-demo"
+        }
+      ],
+      "youtube": {
+        "videoId": "7_TEiiVZ1SY",
+        "viewCount": 48750,
+        "publishedAt": "2026-12-10T10:01:50Z",
+        "channelSubscriberCount": 104,
+        "channelCountry": null,
+        "viewVelocity": 11159.598075152677
+      }
+    },
+    {
+      "artist": "さらさ",
+      "title": "諦めの悪い星",
+      "firstSeen": "2026-12-10T15:00:26.000Z",
+      "youtubeId": "KM5nCIwvmbQ",
+      "newcomer": false,
+      "snsBuzz": false,
+      "inCircuitScene": false,
+      "tiktokUrl": "https://www.tiktok.com/search?q=%E3%81%95%E3%82%89%E3%81%95%20%E8%AB%A6%E3%82%81%E3%81%AE%E6%82%AA%E3%81%84%E6%98%9F",
+      "sources": [
+        {
+          "blog": "Spincoaster",
+          "url": "https://spincoaster.com/news/salasa-akiramenowarui-hoshi-matsurika-kanriden"
+        }
+      ],
+      "youtube": {
+        "videoId": "KM5nCIwvmbQ",
+        "viewCount": 143200,
+        "publishedAt": "2026-12-13T05:15:28Z",
+        "channelSubscriberCount": 3100000,
+        "channelCountry": "JP",
+        "viewVelocity": 91367.16575780098
+      }
+    },
+    {
+      "artist": "kamome sano",
+      "title": "J-POP",
+      "firstSeen": "2026-12-10T09:10:05.000Z",
+      "youtubeId": null,
+      "newcomer": false,
+      "snsBuzz": false,
+      "inCircuitScene": false,
+      "tiktokUrl": "https://www.tiktok.com/search?q=kamome%20sano%20J-POP",
+      "sources": [
+        {
+          "blog": "Spincoaster",
+          "url": "https://spincoaster.com/news/kamome-sano-j-pop-hasegawa-hakushi-jubeat"
+        }
+      ],
+      "youtube": {
+        "videoId": "2Dr1pUoJFU0",
+        "viewCount": 8534,
+        "publishedAt": "2026-12-13T10:01:31Z",
+        "channelSubscriberCount": 29,
+        "channelCountry": null,
+        "viewVelocity": 6235.310389981906
+      }
+    },
+    {
+      "artist": "saccharin",
+      "title": "AKOGARE",
+      "firstSeen": "2026-12-09T12:00:20.000Z",
+      "youtubeId": "wBZ0bJZxhLY",
+      "newcomer": false,
+      "snsBuzz": false,
+      "inCircuitScene": false,
+      "tiktokUrl": "https://www.tiktok.com/search?q=saccharin%20AKOGARE",
+      "sources": [
+        {
+          "blog": "Spincoaster",
+          "url": "https://spincoaster.com/news/saccharin-akogare-grey93-studios"
+        }
+      ],
+      "youtube": {
+        "videoId": "wBZ0bJZxhLY",
+        "viewCount": 530,
+        "publishedAt": "2026-12-09T12:00:15Z",
+        "channelSubscriberCount": 2460,
+        "channelCountry": "JP",
+        "viewVelocity": 100.26099826061005
+      }
+    },
+    {
+      "artist": "maco marets",
+      "title": "Blinded",
+      "firstSeen": "2026-12-09T11:00:17.000Z",
+      "youtubeId": "h4T0KPo91rI",
+      "newcomer": false,
+      "snsBuzz": false,
+      "inCircuitScene": false,
+      "tiktokUrl": "https://www.tiktok.com/search?q=maco%20marets%20Blinded",
+      "sources": [
+        {
+          "blog": "Spincoaster",
+          "url": "https://spincoaster.com/news/maco-marets-blinded-ft-cutty-scooner"
+        }
+      ],
+      "youtube": {
+        "videoId": "h4T0KPo91rI",
+        "viewCount": 2991,
+        "publishedAt": "2026-12-09T11:00:02Z",
+        "channelSubscriberCount": 14000,
+        "channelCountry": "JP",
+        "viewVelocity": 561.3717422331067
+      }
+    },
+    {
+      "artist": "skillkills",
+      "title": "PainPain",
+      "firstSeen": "2026-12-09T09:00:15.000Z",
+      "youtubeId": "rtOz5_FA_Rs",
+      "newcomer": false,
+      "snsBuzz": false,
+      "inCircuitScene": false,
+      "tiktokUrl": "https://www.tiktok.com/search?q=skillkills%20PainPain",
+      "sources": [
+        {
+          "blog": "Spincoaster",
+          "url": "https://spincoaster.com/news/skillkills-painpain"
+        }
+      ],
+      "youtube": {
+        "videoId": "rtOz5_FA_Rs",
+        "viewCount": 153,
+        "publishedAt": "2026-12-08T10:03:28Z",
+        "channelSubscriberCount": 184,
+        "channelCountry": null,
+        "viewVelocity": 24.029013332197902
+      }
+    },
+    {
+      "artist": "FLEUR & JASMINE",
+      "title": "PLAYBACK",
+      "firstSeen": "2026-12-08T15:00:04.000Z",
+      "youtubeId": null,
+      "newcomer": false,
+      "snsBuzz": false,
+      "inCircuitScene": false,
+      "tiktokUrl": "https://www.tiktok.com/search?q=FLEUR%20%26%20JASMINE%20PLAYBACK",
+      "sources": [
+        {
+          "blog": "Spincoaster",
+          "url": "https://spincoaster.com/news/fleur-jasmine-playback"
+        }
+      ],
+      "youtube": {
+        "videoId": "CS6a5V2vO2Q",
+        "viewCount": 584,
+        "publishedAt": "2026-12-01T10:05:18Z",
+        "channelSubscriberCount": 287,
+        "channelCountry": null,
+        "viewVelocity": 43.692855863034225
+      }
+    },
+    {
+      "artist": "Nust B",
+      "title": "バージン",
+      "firstSeen": "2026-12-08T12:00:22.000Z",
+      "youtubeId": "PDely9QFoZE",
+      "newcomer": false,
+      "snsBuzz": false,
+      "inCircuitScene": false,
+      "tiktokUrl": "https://www.tiktok.com/search?q=Nust%20B%20%E3%83%90%E3%83%BC%E3%82%B8%E3%83%B3",
+      "sources": [
+        {
+          "blog": "Spincoaster",
+          "url": "https://spincoaster.com/news/nust-b-virgin-who28-filix-wang"
+        }
+      ],
+      "youtube": {
+        "videoId": "PDely9QFoZE",
+        "viewCount": 121367,
+        "publishedAt": "2026-12-08T12:00:06Z",
+        "channelSubscriberCount": 7120,
+        "channelCountry": null,
+        "viewVelocity": 19306.565017557965
+      }
+    }
+  ]
+}
