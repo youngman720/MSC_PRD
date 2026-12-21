@@ -1,0 +1,303 @@
+{
+  "weekOf": "2026-12-21",
+  "generatedAt": "2026-12-21T10:18:06.301Z",
+  "blogsChecked": [
+    "Spincoaster",
+    "ROCKIN'ON JAPAN",
+    "BARKS",
+    "eggs"
+  ],
+  "blogsWithResults": [
+    "Spincoaster"
+  ],
+  "songs": [
+    {
+      "artist": "SKyNET",
+      "title": "What You Do?",
+      "firstSeen": "2026-12-21T09:00:54.000Z",
+      "youtubeId": null,
+      "newcomer": false,
+      "snsBuzz": false,
+      "inCircuitScene": false,
+      "tiktokUrl": "https://www.tiktok.com/search?q=SKyNET%20What%20You%20Do%3F",
+      "sources": [
+        {
+          "blog": "Spincoaster",
+          "url": "https://spincoaster.com/news/sky-net-what-you-do-vetteboy"
+        }
+      ],
+      "youtube": {
+        "videoId": "4DQsG3TKQ0I",
+        "viewCount": 1821376,
+        "publishedAt": "2010-12-02T20:18:54Z",
+        "channelSubscriberCount": 1300,
+        "channelCountry": null,
+        "viewVelocity": 310.6780864266204
+      }
+    },
+    {
+      "artist": "7",
+      "title": "25",
+      "firstSeen": "2026-12-21T09:00:40.000Z",
+      "youtubeId": "8TZuHJa4qr4",
+      "newcomer": false,
+      "snsBuzz": false,
+      "inCircuitScene": false,
+      "tiktokUrl": "https://www.tiktok.com/search?q=7%2025",
+      "sources": [
+        {
+          "blog": "Spincoaster",
+          "url": "https://spincoaster.com/news/7-25-prod-by-vlot"
+        }
+      ],
+      "youtube": {
+        "videoId": "8TZuHJa4qr4",
+        "viewCount": 31196,
+        "publishedAt": "2026-12-18T11:00:10Z",
+        "channelSubscriberCount": 45800,
+        "channelCountry": "JP",
+        "viewVelocity": 10500.90869121571
+      }
+    },
+    {
+      "artist": "Kvi Baba",
+      "title": "しぬくらいに",
+      "firstSeen": "2026-12-17T09:00:37.000Z",
+      "youtubeId": "Cu4MFO3yFOE",
+      "newcomer": false,
+      "snsBuzz": false,
+      "inCircuitScene": false,
+      "tiktokUrl": "https://www.tiktok.com/search?q=Kvi%20Baba%20%E3%81%97%E3%81%AC%E3%81%8F%E3%82%89%E3%81%84%E3%81%AB",
+      "sources": [
+        {
+          "blog": "Spincoaster",
+          "url": "https://spincoaster.com/news/kvi-baba-shinukuraini-meradeath-ed"
+        }
+      ],
+      "youtube": {
+        "videoId": "Cu4MFO3yFOE",
+        "viewCount": 61782,
+        "publishedAt": "2026-09-27T10:42:08Z",
+        "channelSubscriberCount": 790000,
+        "channelCountry": "JP",
+        "viewVelocity": 726.9897740237228
+      }
+    },
+    {
+      "artist": "ISLND",
+      "title": "MISS U",
+      "firstSeen": "2026-12-16T10:03:05.000Z",
+      "youtubeId": "0C384M6oiAY",
+      "newcomer": false,
+      "snsBuzz": false,
+      "inCircuitScene": false,
+      "tiktokUrl": "https://www.tiktok.com/search?q=ISLND%20MISS%20U",
+      "sources": [
+        {
+          "blog": "Spincoaster",
+          "url": "https://spincoaster.com/news/islnd-miss-u"
+        }
+      ],
+      "youtube": {
+        "videoId": "0C384M6oiAY",
+        "viewCount": 1059,
+        "publishedAt": "2026-12-16T08:46:00Z",
+        "channelSubscriberCount": 1580,
+        "channelCountry": null,
+        "viewVelocity": 209.12479956262104
+      }
+    },
+    {
+      "artist": "HOME",
+      "title": "Morning Acid Rain",
+      "firstSeen": "2026-12-16T10:00:07.000Z",
+      "youtubeId": null,
+      "newcomer": false,
+      "snsBuzz": false,
+      "inCircuitScene": false,
+      "tiktokUrl": "https://www.tiktok.com/search?q=HOME%20Morning%20Acid%20Rain",
+      "sources": [
+        {
+          "blog": "Spincoaster",
+          "url": "https://spincoaster.com/news/home-morning-acid-rain"
+        }
+      ],
+      "youtube": {
+        "videoId": "H2BOKITH6bU",
+        "viewCount": 1723,
+        "publishedAt": "2026-12-15T10:04:22Z",
+        "channelSubscriberCount": 31,
+        "channelCountry": null,
+        "viewVelocity": 286.71077165165275
+      }
+    },
+    {
+      "artist": "18scott",
+      "title": "Money&Love",
+      "firstSeen": "2026-12-16T08:21:32.000Z",
+      "youtubeId": null,
+      "newcomer": false,
+      "snsBuzz": false,
+      "inCircuitScene": false,
+      "tiktokUrl": "https://www.tiktok.com/search?q=18scott%20Money%26Love",
+      "sources": [
+        {
+          "blog": "Spincoaster",
+          "url": "https://spincoaster.com/news/18scott-money-and-love"
+        }
+      ],
+      "youtube": {
+        "videoId": "SFSEr8D5bUQ",
+        "viewCount": 562,
+        "publishedAt": "2026-12-15T10:05:01Z",
+        "channelSubscriberCount": 16,
+        "channelCountry": null,
+        "viewVelocity": 93.52498983787679
+      }
+    },
+    {
+      "artist": "5ho Sakai",
+      "title": "doomscrolling",
+      "firstSeen": "2026-12-16T04:00:22.000Z",
+      "youtubeId": null,
+      "newcomer": true,
+      "snsBuzz": false,
+      "inCircuitScene": false,
+      "tiktokUrl": "https://www.tiktok.com/search?q=5ho%20Sakai%20doomscrolling",
+      "sources": [
+        {
+          "blog": "Spincoaster",
+          "url": "https://spincoaster.com/news/5ho-sakai-doomscrolling-lcd-leak"
+        }
+      ],
+      "youtube": {
+        "videoId": "qbRDc8zkyvg",
+        "viewCount": 62,
+        "publishedAt": "2026-12-15T10:04:33Z",
+        "channelSubscriberCount": 0,
+        "channelCountry": null,
+        "viewVelocity": 10.317147094812196
+      }
+    },
+    {
+      "artist": "DURDN",
+      "title": "Trace",
+      "firstSeen": "2026-12-16T03:00:18.000Z",
+      "youtubeId": "ff-AccFZtPA",
+      "newcomer": false,
+      "snsBuzz": false,
+      "inCircuitScene": false,
+      "tiktokUrl": "https://www.tiktok.com/search?q=DURDN%20Trace",
+      "sources": [
+        {
+          "blog": "Spincoaster",
+          "url": "https://spincoaster.com/news/durdn-trace-lyric-video"
+        }
+      ],
+      "youtube": {
+        "videoId": "ff-AccFZtPA",
+        "viewCount": 7338,
+        "publishedAt": "2026-12-15T15:00:23Z",
+        "channelSubscriberCount": 32600,
+        "channelCountry": null,
+        "viewVelocity": 1264.3062787160968
+      }
+    },
+    {
+      "artist": "No Buses",
+      "title": "諦めない",
+      "firstSeen": "2026-12-16T03:00:17.000Z",
+      "youtubeId": null,
+      "newcomer": false,
+      "snsBuzz": false,
+      "inCircuitScene": false,
+      "tiktokUrl": "https://www.tiktok.com/search?q=No%20Buses%20%E8%AB%A6%E3%82%81%E3%81%AA%E3%81%84",
+      "sources": [
+        {
+          "blog": "Spincoaster",
+          "url": "https://spincoaster.com/news/no-buses-akiramenai-tour-2027"
+        }
+      ],
+      "youtube": {
+        "videoId": "YIngoRfjNJo",
+        "viewCount": 9067,
+        "publishedAt": "2026-12-15T10:04:41Z",
+        "channelSubscriberCount": 861,
+        "channelCountry": null,
+        "viewVelocity": 1508.8228076469504
+      }
+    },
+    {
+      "artist": "luv",
+      "title": "ink",
+      "firstSeen": "2026-12-16T00:00:48.000Z",
+      "youtubeId": "j6dVKIBkLUE",
+      "newcomer": false,
+      "snsBuzz": false,
+      "inCircuitScene": false,
+      "tiktokUrl": "https://www.tiktok.com/search?q=luv%20ink",
+      "sources": [
+        {
+          "blog": "Spincoaster",
+          "url": "https://spincoaster.com/news/luv-ink-shukan-rensai-f-no-taizai-op"
+        }
+      ],
+      "youtube": {
+        "videoId": "j6dVKIBkLUE",
+        "viewCount": 207911,
+        "publishedAt": "2026-12-15T22:00:31Z",
+        "channelSubscriberCount": 32600,
+        "channelCountry": "JP",
+        "viewVelocity": 37718.237177164774
+      }
+    },
+    {
+      "artist": "Joe Cupertino × Esosa Vee",
+      "title": "BRiTNEY",
+      "firstSeen": "2026-12-15T15:00:43.000Z",
+      "youtubeId": null,
+      "newcomer": false,
+      "snsBuzz": false,
+      "inCircuitScene": false,
+      "tiktokUrl": "https://www.tiktok.com/search?q=Joe%20Cupertino%20%C3%97%20Esosa%20Vee%20BRiTNEY",
+      "sources": [
+        {
+          "blog": "Spincoaster",
+          "url": "https://spincoaster.com/news/joe-cupertino-esosa-vee-britney"
+        }
+      ],
+      "youtube": {
+        "videoId": "PqaxGnLJLNk",
+        "viewCount": 7011,
+        "publishedAt": "2026-12-15T10:02:35Z",
+        "channelSubscriberCount": 71,
+        "channelCountry": null,
+        "viewVelocity": 1166.4045645498268
+      }
+    },
+    {
+      "artist": "eyed",
+      "title": "rage",
+      "firstSeen": "2026-12-15T11:00:06.000Z",
+      "youtubeId": "3YwqA4PsILA",
+      "newcomer": false,
+      "snsBuzz": false,
+      "inCircuitScene": false,
+      "tiktokUrl": "https://www.tiktok.com/search?q=eyed%20rage",
+      "sources": [
+        {
+          "blog": "Spincoaster",
+          "url": "https://spincoaster.com/news/eyed-rage-new-visual-kawabata-kenta"
+        }
+      ],
+      "youtube": {
+        "videoId": "3YwqA4PsILA",
+        "viewCount": 3203,
+        "publishedAt": "2026-12-15T11:00:38Z",
+        "channelSubscriberCount": 14700,
+        "channelCountry": "JP",
+        "viewVelocity": 536.4739972265606
+      }
+    }
+  ]
+}
